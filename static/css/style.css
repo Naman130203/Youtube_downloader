@@ -1,0 +1,59 @@
+/* Import Poppins font for a playful look */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+/* Apply Poppins font and reset default margins */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    /* Fun gradient background */
+    background: linear-gradient(135deg, #ff6b6b, #4ecdc4);
+    min-height: 100vh;
+}
+
+/* Center content and add padding */
+.container {
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.9); /* Slightly transparent white for contrast */
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 600px; /* Keep it compact */
+}
+
+/* Style the header for a fun vibe */
+h1 {
+    color: #2c3e50;
+    font-weight: 600;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Style buttons with hover animation */
+.btn-primary, .btn-success {
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-primary:hover, .btn-success:hover {
+    transform: scale(1.05); /* Slight zoom on hover */
+    background-color: #e84393; /* Fun pink on hover */
+}
+
+/* Style the input field */
+.input-group input {
+    border-radius: 10px;
+}
+
+/* Center and style the loading spinner */
+#loading {
+    margin: 20px 0;
+}
+
+/* Style the error message */
+.alert {
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* Add margin to the disclaimer */
+.text-muted {
+    font-size: 0.9em;
+}
